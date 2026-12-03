@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-01T19:14:59.631463+00:00",
+  "generated_at": "2026-12-03T00:26:57.366580+00:00",
   "archives": [
+    {
+      "date": "2026-12-03",
+      "file": "data/archives/2026-12-03.json",
+      "paper_count": 598,
+      "period": "2026-11-27 → 2026-12-03"
+    },
     {
       "date": "2026-12-01",
       "file": "data/archives/2026-12-01.json",
