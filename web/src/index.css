@@ -1,0 +1,4 @@
+/* Tailwind v4 entry. Used by the landing page and any new pages.
+   The atlas keeps the legacy assets/styles.css (imported in Phase 3); whether
+   preflight needs scoping is checked there with screenshots. */
+@import "tailwindcss";
