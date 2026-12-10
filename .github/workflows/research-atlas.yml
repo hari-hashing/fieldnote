@@ -69,6 +69,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
       - name: Python syntax
         run: python -m compileall -q scripts
       - name: JavaScript syntax
@@ -78,6 +80,12 @@ jobs:
           node --check assets/newsletter-config.js
           node --check assets/newsletter.js
           node --check newsletter/worker.js
+      - name: Install landing page dependencies
+        run: npm --prefix web ci
+      - name: Typecheck landing page
+        run: npm --prefix web run typecheck
+      - name: Build landing page
+        run: npm --prefix web run build
       - name: Data checks and static build
         run: python scripts/test_site.py
       - name: Upload Pages artifact
