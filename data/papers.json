@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T16:50:27.063326+00:00",
-  "last_ingestion": "2026-12-10T16:50:27.063326+00:00",
+  "generated_at": "2026-12-10T21:25:22.667320+00:00",
+  "last_ingestion": "2026-12-10T21:25:22.667320+00:00",
   "sources": {
     "arxiv": 1073,
     "openreview": 0,
