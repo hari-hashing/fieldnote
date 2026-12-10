@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json,subprocess,sys
+import json,re,subprocess,sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]
@@ -22,6 +22,15 @@ def main():
   updated=item.find('{http://www.w3.org/2005/Atom}updated').text
   assert 'T' in updated and updated.endswith('Z'), 'Atom updated timestamps must be RFC3339 UTC date-times'
  assert len(list((R/'_site'/'papers').glob('*/index.html'))) == len(papers), 'One indexable page should be built per paper'
+ # Site layout: React landing page at /, the original atlas at /atlas/
+ landing_html=(R/'_site'/'index.html').read_text(encoding='utf-8')
+ assert re.search(r'(src|href)="\./app/[^"]+\.js"',landing_html), '_site/index.html must load the ./app/ bundles'
+ atlas=(R/'_site'/'atlas'/'index.html').read_text(encoding='utf-8')
+ assert re.search(r'<head[^>]*>\s*<base href="\.\./">',atlas), 'atlas/index.html needs <base href="../"> first in <head>'
+ for term in ('newsletter-form','theme-select','font-select','/atlas/"'):assert term in atlas,term
+ for page in (R/'_site'/'papers').glob('*/index.html'):
+  assert 'href="../../atlas/"' in page.read_text(encoding='utf-8'), f'{page} must link back to ../../atlas/'
+ assert any(loc.text.endswith('/atlas/') for loc in ET.parse(R/'_site'/'sitemap.xml').getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')), 'sitemap must list /atlas/'
  # landing.json: the landing page's only data file (contract in build_site.landing_data)
  assert (R/'_site'/'data'/'landing.json').exists(), 'landing.json must be built'
  landing=json.loads((R/'_site'/'data'/'landing.json').read_text(encoding='utf-8'))

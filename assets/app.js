@@ -1,7 +1,9 @@
 const DATA = { papers: null, taxonomy: null, opportunities: null, archives: [] };
 const $ = (s, root=document) => root.querySelector(s);
 const $$ = (s, root=document) => [...root.querySelectorAll(s)];
-const safeUrl = v => { try { const u = new URL(String(v||''), window.location.href); return ['http:','https:'].includes(u.protocol) ? u.href : '#'; } catch { return '#'; } };
+// The atlas is served from /atlas/ with <base href="../">: resolve against the document base, and make the
+// fallback an explicit same-page link (a bare '#' would resolve to the site root, i.e. the landing page).
+const safeUrl = v => { const self = window.location.href.split('#')[0] + '#'; try { const u = new URL(String(v||''), document.baseURI); return ['http:','https:'].includes(u.protocol) ? u.href : self; } catch { return self; } };
 const esc = (v='') => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const binById = id => DATA.taxonomy.find(x => x.id === id);
 const dateFmt = d => d ? new Date(d+'T00:00:00Z').toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}) : 'Date unavailable';

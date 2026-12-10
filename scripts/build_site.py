@@ -23,7 +23,7 @@ def paper_html(p,canonical):
  data={'@context':'https://schema.org','@type':'ScholarlyArticle','headline':title,'author':[{'@type':'Person','name':x.strip()} for x in authors.split(',') if x.strip()],'datePublished':p.get('first_published') or None,'url':canonical,'sameAs':paper_url,'description':abstract[:500],'isAccessibleForFree':True}
  esc=lambda x:html.escape(str(x),quote=True)
  code=p.get('code_url'); code_link=f'<p><a href="{esc(code)}" rel="nofollow">Official code/project ↗</a></p>' if code else ''
- return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Fieldnote</title><meta name="description" content="{esc(abstract[:300])}"><meta name="robots" content="index,follow"><link rel="canonical" href="{esc(canonical)}"><link rel="stylesheet" href="../../assets/styles.css"><script type="application/ld+json">{json.dumps(data,ensure_ascii=False).replace('<','\\\\u003c')}</script></head><body><main style="max-width:900px;margin:8vh auto;padding:24px"><p><a href="../../">← Fieldnote Research Atlas</a></p><p class="eyebrow">RESEARCH PAPER · {esc(p.get('first_published',''))}</p><h1>{esc(title)}</h1><p>{esc(authors)}</p><p>{esc(p.get('venue','Venue not verified'))}</p><h2>Abstract / indexed summary</h2><p style="line-height:1.85">{esc(abstract)}</p><p><a href="{esc(paper_url)}" rel="nofollow">Open primary paper source ↗</a></p>{code_link}<p>Research classification: {esc(p.get('primary_bin','Unclassified'))}</p></main></body></html>"""
+ return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Fieldnote</title><meta name="description" content="{esc(abstract[:300])}"><meta name="robots" content="index,follow"><link rel="canonical" href="{esc(canonical)}"><link rel="stylesheet" href="../../assets/styles.css"><script type="application/ld+json">{json.dumps(data,ensure_ascii=False).replace('<','\\\\u003c')}</script></head><body><main style="max-width:900px;margin:8vh auto;padding:24px"><p><a href="../../atlas/">← Fieldnote Research Atlas</a></p><p class="eyebrow">RESEARCH PAPER · {esc(p.get('first_published',''))}</p><h1>{esc(title)}</h1><p>{esc(authors)}</p><p>{esc(p.get('venue','Venue not verified'))}</p><h2>Abstract / indexed summary</h2><p style="line-height:1.85">{esc(abstract)}</p><p><a href="{esc(paper_url)}" rel="nofollow">Open primary paper source ↗</a></p>{code_link}<p>Research classification: {esc(p.get('primary_bin','Unclassified'))}</p></main></body></html>"""
 # ── Landing page data ────────────────────────────────────────────────────────
 # _site/data/landing.json is the ONLY file the landing route fetches (never
 # papers.json). Its shape is the contract with web/src/lib/landing.ts:
@@ -98,10 +98,29 @@ def landing_data(root=ROOT):
          'bins':[{'id':b['id'],'name':b['name'],'count':counts[i]} for i,b in enumerate(taxonomy)],
          'bridges':bridges}
 
+# ── Site layout ──────────────────────────────────────────────────────────────
+#   /          the React landing page (web/dist, built by `npm --prefix web run build`)
+#   /atlas/    the original atlas: the repo-root index.html, unchanged except for
+#              <base href="../"> (so assets/, data/ and papers/ still resolve) and its canonical URL
+WEB_DIST=ROOT/'web'/'dist'
+
+def atlas_html(src):
+ head=re.search(r'<head(\s[^>]*)?>',src,re.I)
+ if not head or len(re.findall(r'<head(\s[^>]*)?>',src,re.I))!=1:raise SystemExit('build_site: index.html must have exactly one <head>')
+ if re.search(r'<base\b',src,re.I):raise SystemExit('build_site: index.html already has a <base>; refusing to add another')
+ out=src[:head.end()]+'<base href="../">'+src[head.end():]
+ out,n=re.subn(r'(<link\s+rel="canonical"\s+href=")[^"]*(")',lambda m:m.group(1)+SITE+'/atlas/'+m.group(2),out)
+ if n!=1:raise SystemExit(f'build_site: expected one canonical link in index.html, found {n}')
+ return out
+
 def main():
+ if not (WEB_DIST/'index.html').is_file():
+  raise SystemExit(f'build_site: {WEB_DIST} is missing or has no index.html. Build the landing page first: npm --prefix web ci && npm --prefix web run build')
  if OUT.exists():shutil.rmtree(OUT)
- OUT.mkdir(parents=True)
- for name in ('index.html','privacy.html','robots.txt','README.md','LICENSE'):
+ shutil.copytree(WEB_DIST,OUT)  # landing page at the site root
+ (OUT/'atlas').mkdir()
+ (OUT/'atlas'/'index.html').write_text(atlas_html((ROOT/'index.html').read_text(encoding='utf-8')),encoding='utf-8')
+ for name in ('privacy.html','robots.txt','README.md','LICENSE'):
   if (ROOT/name).exists():shutil.copy2(ROOT/name,OUT/name)
  for name in ('assets','docs'):
   if (ROOT/name).exists():shutil.copytree(ROOT/name,OUT/name)
@@ -111,7 +130,7 @@ def main():
  if (ROOT/'data'/'archives').exists():shutil.copytree(ROOT/'data'/'archives',dataout/'archives')
  (dataout/'landing.json').write_text(json.dumps(landing_data(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  pdb=read(ROOT/'data'/'papers.json',{'papers':[]});papers=pdb if isinstance(pdb,list) else pdb.get('papers',[]);stamp=pdb.get('generated_at','') if isinstance(pdb,dict) else ''
- urls=[SITE+'/',SITE+'/privacy.html'];seen=set();feeditems=[]
+ urls=[SITE+'/',SITE+'/atlas/',SITE+'/privacy.html'];seen=set();feeditems=[]
  for p in sorted(papers,key=lambda x:str(x.get('first_published') or ''),reverse=True):
   title=str(p.get('title') or '').strip();pid=str(p.get('id') or title)
   if not title or pid in seen:continue
