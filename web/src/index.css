@@ -1,0 +1,71 @@
+/* Tailwind v4, imported piecewise so preflight is scoped to the landing page.
+   `@import "tailwindcss"` would apply preflight globally and restyle the atlas,
+   which must keep looking exactly like the old site (browser defaults +
+   assets/styles.css). Theme variables and utilities only take effect where a
+   class is used. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "./styles/landing-preflight.css"; /* generated, @layer base, under html.landing-active */
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Landing theme (from landing-react-src). These only define custom properties
+   and utilities; none of the names collide with assets/styles.css. */
+@theme {
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-ink: #eef0f6;
+  --color-muted: #9aa0b4;
+  --color-faint: #5c6276;
+  --color-accent: #ffb86b;
+  --color-accent-2: #7fd6ff;
+  --color-bg: #07080c;
+}
+
+/* shadcn tokens used by the Kokonut button */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-border: var(--border);
+}
+
+/* ── Landing page only ────────────────────────────────────────────────────────
+   pages/Landing.tsx adds html.landing-active on mount and removes it on
+   unmount, so none of this survives client-side navigation to the atlas.
+   Scrolling is native; pages/landing/useSettle.ts glides to a page boundary
+   when it stops (no scroll-snap, no wheel interception). */
+html.landing-active {
+  --background: #07080c;
+  --foreground: #eef0f6;
+  --primary: #ffb86b;
+  --primary-foreground: #07080c;
+  --secondary: #1a1d27;
+  --secondary-foreground: #eef0f6;
+  --destructive: #ff6b6b;
+  --accent-foreground: #eef0f6;
+  --input: rgba(238, 240, 246, 0.14);
+  --ring: #ffb86b;
+  --border: rgba(238, 240, 246, 0.12);
+
+  background: var(--color-bg);
+}
+html.landing-active body {
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+/* Short screens: shrink everything a little so each page still fits in one screen */
+@media (max-height: 780px) { html.landing-active { font-size: 15px; } }
+@media (max-height: 700px) { html.landing-active { font-size: 14px; } }
+@media (max-height: 620px) { html.landing-active { font-size: 13px; } }

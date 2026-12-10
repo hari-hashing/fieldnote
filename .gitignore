@@ -7,3 +7,6 @@ _site/
 newsletter/.dev.vars
 node_modules/
 newsletter/node_modules/
+.gstack/
+web/dist/
+web/node_modules/
