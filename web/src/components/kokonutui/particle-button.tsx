@@ -343,7 +343,18 @@ export default function ParticleButton({
     measure();
     const observer = new ResizeObserver(measure);
     observer.observe(content);
-    return () => observer.disconnect();
+    // Fieldnote patch: the label also widens when a web font finishes loading or the
+    // root font-size changes (max-height media queries); neither resizes `content`.
+    let alive = true;
+    document.fonts?.ready.then(() => alive && measure());
+    document.fonts?.addEventListener("loadingdone", measure);
+    window.addEventListener("resize", measure);
+    return () => {
+      alive = false;
+      observer.disconnect();
+      document.fonts?.removeEventListener("loadingdone", measure);
+      window.removeEventListener("resize", measure);
+    };
   }, [status]);
 
   // Success fires the burst and error shakes, whether the status came from
