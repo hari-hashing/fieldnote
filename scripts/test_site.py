@@ -22,6 +22,22 @@ def main():
   updated=item.find('{http://www.w3.org/2005/Atom}updated').text
   assert 'T' in updated and updated.endswith('Z'), 'Atom updated timestamps must be RFC3339 UTC date-times'
  assert len(list((R/'_site'/'papers').glob('*/index.html'))) == len(papers), 'One indexable page should be built per paper'
+ # landing.json: the landing page's only data file (contract in build_site.landing_data)
+ assert (R/'_site'/'data'/'landing.json').exists(), 'landing.json must be built'
+ landing=json.loads((R/'_site'/'data'/'landing.json').read_text(encoding='utf-8'))
+ assert set(landing)=={'stats','cards','bins','bridges'}, sorted(landing)
+ assert set(landing['stats'])=={'papers','bins','opps'} and all(isinstance(v,int) for v in landing['stats'].values())
+ assert 0<len(landing['cards'])<=8, len(landing['cards'])
+ for c in landing['cards']:
+  assert set(c)=={'id','title','bin','bin_index','year','abstract'}, sorted(c)
+  assert isinstance(c['bin_index'],int) and 0<=c['bin_index']<len(bins), c
+  assert c['bin']==bins[c['bin_index']]['name'] and len(c['title'])<95, c
+ assert len(landing['bins'])==len(bins) and [b['id'] for b in landing['bins']]==[b['id'] for b in bins]
+ assert sum(b['count'] for b in landing['bins'])==sum(1 for p in papers if p.get('primary_bin') in valid)
+ assert len(landing['bridges'])<=16
+ for a,b,n in landing['bridges']:
+  assert 0<=a<b<len(bins) and isinstance(n,int) and n>0, (a,b,n)
+ assert [n for *_,n in landing['bridges']]==sorted((n for *_,n in landing['bridges']),reverse=True), 'bridges sorted by count'
  workflow=(R/'.github/workflows/research-atlas.yml').read_text(encoding='utf-8')
  assert 'pull_request:' in workflow and 'actions/deploy-pages@v4' in workflow and "github.event.pull_request.head.sha || 'main'" in workflow
  worker=(R/'newsletter/worker.js').read_text(encoding='utf-8')
