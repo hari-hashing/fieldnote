@@ -1,10 +1,10 @@
 {
   "snapshot_date": "2026-12-11",
-  "generated_at": "2026-12-11T16:54:04.028327+00:00",
+  "generated_at": "2026-12-11T16:55:55.069709+00:00",
   "period_start": "2026-12-05",
   "period_end": "2026-12-11",
   "paper_count": 683,
-  "new_to_index_count": 33,
+  "new_to_index_count": 0,
   "source_counts": {
     "arxiv": 1084,
     "openreview": 0,
