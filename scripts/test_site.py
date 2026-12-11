@@ -27,6 +27,7 @@ def main():
  assert re.search(r'(src|href)="\./app/[^"]+\.js"',landing_html), '_site/index.html must load the ./app/ bundles'
  atlas=(R/'_site'/'atlas'/'index.html').read_text(encoding='utf-8')
  assert re.search(r'<head[^>]*>\s*<base href="\.\./">',atlas), 'atlas/index.html needs <base href="../"> first in <head>'
+ assert atlas.count('href="./"')>=2, 'atlas needs links back to the landing page (brand + Home)'
  for term in ('newsletter-form','theme-select','font-select','/atlas/"'):assert term in atlas,term
  for page in (R/'_site'/'papers').glob('*/index.html'):
   assert 'href="../../atlas/"' in page.read_text(encoding='utf-8'), f'{page} must link back to ../../atlas/'
