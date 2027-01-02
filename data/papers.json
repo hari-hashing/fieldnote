@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T09:45:16.536776+00:00",
-  "last_ingestion": "2027-01-01T09:45:16.536776+00:00",
+  "generated_at": "2027-01-02T09:07:25.712382+00:00",
+  "last_ingestion": "2027-01-02T09:07:25.712382+00:00",
   "sources": {
-    "arxiv": 811,
+    "arxiv": 736,
     "openreview": 0,
-    "openalex_discovery": 217
+    "openalex_discovery": 216
   },
   "papers": [
     {
@@ -38,7 +38,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -72,7 +72,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -106,7 +106,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -136,7 +136,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -169,7 +169,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -204,7 +204,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -239,7 +239,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -272,7 +272,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -306,7 +306,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -339,7 +339,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -374,7 +374,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -406,7 +406,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -441,7 +441,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -475,7 +475,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -505,7 +505,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -540,7 +540,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -581,7 +581,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -620,7 +620,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -656,7 +656,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -693,7 +693,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -734,7 +734,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -769,7 +769,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -805,7 +805,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -843,7 +843,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -882,7 +882,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -917,7 +917,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -952,7 +952,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -990,7 +990,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1031,7 +1031,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1069,7 +1069,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -1110,7 +1110,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1146,7 +1146,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -1184,7 +1184,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -1224,7 +1224,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1264,7 +1264,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1305,7 +1305,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1343,7 +1343,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1383,7 +1383,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -1424,7 +1424,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1464,7 +1464,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1502,7 +1502,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1540,7 +1540,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -1583,7 +1583,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -1620,7 +1620,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -1659,7 +1659,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/Jq-F/RecoverScope",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -1696,7 +1696,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -1734,7 +1734,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1772,7 +1772,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1810,7 +1810,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -1846,7 +1846,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -1887,7 +1887,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1923,7 +1923,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -1963,7 +1963,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2004,7 +2004,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/wyh-autonomy/PolarFlow",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2042,7 +2042,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2081,7 +2081,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -2117,7 +2117,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2159,7 +2159,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -2190,7 +2190,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -2232,7 +2232,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2270,7 +2270,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2305,7 +2305,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -2348,7 +2348,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -2387,7 +2387,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -2430,7 +2430,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2471,7 +2471,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/katsushi-ikeuchi/LFO-BTG",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2512,7 +2512,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2551,7 +2551,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/ViTracing/research-kinebridge-wam",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -2591,7 +2591,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2631,7 +2631,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2670,7 +2670,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2705,7 +2705,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -2741,7 +2741,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2776,7 +2776,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2815,7 +2815,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2845,7 +2845,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -2875,7 +2875,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -2912,7 +2912,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -2953,7 +2953,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -2988,7 +2988,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -3027,7 +3027,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -3069,7 +3069,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -3102,7 +3102,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -3141,7 +3141,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -3178,7 +3178,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -3219,7 +3219,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/Mi3-Lab/driving-through-weather",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -3259,7 +3259,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -3300,7 +3300,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -3337,7 +3337,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -3377,7 +3377,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -3417,7 +3417,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -3459,7 +3459,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -3495,7 +3495,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -3533,7 +3533,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -3569,7 +3569,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -3605,7 +3605,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -3642,7 +3642,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -3678,7 +3678,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -3714,7 +3714,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -3754,7 +3754,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -3792,7 +3792,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -3830,7 +3830,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -3865,7 +3865,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -3905,7 +3905,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -3943,7 +3943,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -3976,7 +3976,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -4013,7 +4013,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4048,7 +4048,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4085,7 +4085,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -4116,7 +4116,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -4152,7 +4152,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -4192,7 +4192,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4227,7 +4227,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -4268,7 +4268,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -4307,7 +4307,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/HiroIshida/tenkai",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4345,7 +4345,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4384,7 +4384,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4422,7 +4422,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4464,7 +4464,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4502,7 +4502,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4540,7 +4540,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4577,7 +4577,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4620,7 +4620,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -4681,7 +4681,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -4722,7 +4722,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4763,7 +4763,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4831,7 +4831,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/D-Star-Robotics/EgoPose",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -4871,7 +4871,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -4911,7 +4911,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -4952,7 +4952,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -4991,7 +4991,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5029,7 +5029,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5068,7 +5068,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -5137,7 +5137,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5177,7 +5177,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5216,7 +5216,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5257,7 +5257,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5296,7 +5296,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -5336,7 +5336,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -5376,7 +5376,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5414,7 +5414,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5482,7 +5482,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/NorwegianSmokedSalmon/Second-Nature",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -5524,7 +5524,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5565,7 +5565,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -5605,7 +5605,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5646,7 +5646,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5685,7 +5685,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5727,7 +5727,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5767,7 +5767,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -5808,7 +5808,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -5847,7 +5847,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -5888,7 +5888,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -5961,7 +5961,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -6000,7 +6000,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6040,7 +6040,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -6080,7 +6080,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -6120,7 +6120,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6160,7 +6160,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6198,7 +6198,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6239,7 +6239,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -6278,7 +6278,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6351,7 +6351,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -6390,7 +6390,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -6433,7 +6433,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/primotion-ai/OpenLAM",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -6473,7 +6473,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6514,7 +6514,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6621,7 +6621,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6660,7 +6660,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6697,7 +6697,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -6733,7 +6733,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6770,7 +6770,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6808,7 +6808,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6846,7 +6846,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6883,7 +6883,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6924,7 +6924,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/ChengenXie/LaGym",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6960,7 +6960,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -6990,7 +6990,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -7030,7 +7030,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -7071,7 +7071,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -7111,7 +7111,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -7149,7 +7149,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -7218,7 +7218,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -7257,7 +7257,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -7299,7 +7299,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -7340,7 +7340,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -7383,7 +7383,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -7413,7 +7413,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -7451,7 +7451,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -7492,7 +7492,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -7530,7 +7530,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -7571,7 +7571,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -7613,7 +7613,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -7655,7 +7655,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -7694,7 +7694,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -7763,7 +7763,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -7793,7 +7793,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -7834,7 +7834,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -7874,7 +7874,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -7907,7 +7907,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -7947,7 +7947,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -7986,7 +7986,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -8025,7 +8025,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -8067,7 +8067,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -8107,7 +8107,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -8148,7 +8148,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -8178,7 +8178,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -8208,7 +8208,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -8246,7 +8246,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -8284,7 +8284,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -8314,7 +8314,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -8354,7 +8354,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -8423,7 +8423,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -8464,7 +8464,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -8505,7 +8505,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -8547,7 +8547,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -8586,7 +8586,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -8623,7 +8623,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -8661,7 +8661,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/yaxley233/Air-Ground-Cooperative-Perception",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -8695,7 +8695,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -8735,7 +8735,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -8772,7 +8772,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -8812,7 +8812,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -8854,7 +8854,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -8927,7 +8927,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9030,7 +9030,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9071,7 +9071,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9111,7 +9111,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9146,7 +9146,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9184,7 +9184,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -9223,7 +9223,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9262,7 +9262,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9301,7 +9301,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -9341,7 +9341,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9381,7 +9381,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9423,7 +9423,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -9464,7 +9464,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -9538,7 +9538,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -9576,7 +9576,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9648,7 +9648,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9689,7 +9689,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -9725,7 +9725,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9760,7 +9760,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9836,7 +9836,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9876,7 +9876,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/dongdongbh/selection-regret",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -9915,7 +9915,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -9956,7 +9956,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -9995,7 +9995,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -10036,7 +10036,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -10074,7 +10074,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -10114,7 +10114,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -10154,7 +10154,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -10230,7 +10230,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -10271,7 +10271,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -10309,7 +10309,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -10348,7 +10348,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -10388,7 +10388,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -10426,7 +10426,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -10464,7 +10464,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -10533,7 +10533,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -10573,7 +10573,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -10651,7 +10651,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -10689,7 +10689,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -10729,7 +10729,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -10798,7 +10798,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -10835,7 +10835,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -10876,7 +10876,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -10914,7 +10914,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -10953,7 +10953,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -10992,7 +10992,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -11032,7 +11032,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -11103,7 +11103,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -11141,7 +11141,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -11180,7 +11180,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -11219,7 +11219,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -11260,7 +11260,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -11302,7 +11302,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -11342,7 +11342,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -11383,7 +11383,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -11422,7 +11422,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -11460,7 +11460,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/chenkangjie1123/Instant-RUA",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -11493,7 +11493,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -11531,7 +11531,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -11571,7 +11571,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -11648,7 +11648,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -11746,7 +11746,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -11786,7 +11786,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -11824,7 +11824,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -11863,7 +11863,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -11905,7 +11905,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -11945,7 +11945,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -11988,7 +11988,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -12026,7 +12026,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -12097,7 +12097,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -12138,7 +12138,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -12179,7 +12179,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -12217,7 +12217,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -12255,7 +12255,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -12324,7 +12324,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -12359,7 +12359,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -12437,7 +12437,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -12477,7 +12477,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -12625,7 +12625,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -12662,7 +12662,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -12700,7 +12700,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -12740,7 +12740,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -12782,7 +12782,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -12824,7 +12824,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -12862,7 +12862,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -12903,7 +12903,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -12943,7 +12943,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -12984,7 +12984,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -13024,7 +13024,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -13064,7 +13064,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -13100,7 +13100,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -13172,7 +13172,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -13211,7 +13211,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -13283,7 +13283,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -13318,7 +13318,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -13408,7 +13408,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -13478,7 +13478,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -13517,7 +13517,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -13559,7 +13559,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -13599,7 +13599,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -13638,7 +13638,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -13710,7 +13710,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -13780,7 +13780,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -13818,7 +13818,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -13859,7 +13859,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -13901,7 +13901,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -13943,7 +13943,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -13982,7 +13982,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14022,7 +14022,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -14062,7 +14062,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/fast-rua/ORA",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -14100,7 +14100,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -14145,7 +14145,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -14185,7 +14185,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14256,7 +14256,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14294,7 +14294,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14331,7 +14331,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -14372,7 +14372,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14410,7 +14410,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14449,7 +14449,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14488,7 +14488,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14528,7 +14528,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -14570,7 +14570,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -14641,7 +14641,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14681,7 +14681,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14719,7 +14719,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14759,7 +14759,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14800,7 +14800,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -14840,7 +14840,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14879,7 +14879,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -14918,7 +14918,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -14996,7 +14996,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15066,7 +15066,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15107,7 +15107,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -15147,7 +15147,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -15188,7 +15188,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15229,7 +15229,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15268,7 +15268,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -15309,7 +15309,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15344,7 +15344,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15384,7 +15384,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15459,7 +15459,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15496,7 +15496,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15564,7 +15564,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15632,7 +15632,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -15674,7 +15674,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/dexmal/opendm",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -15714,7 +15714,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15785,7 +15785,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15820,7 +15820,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15856,7 +15856,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15894,7 +15894,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -15934,7 +15934,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16008,7 +16008,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16047,7 +16047,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16087,7 +16087,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16123,7 +16123,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16164,7 +16164,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -16200,7 +16200,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -16238,7 +16238,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -16276,7 +16276,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16312,7 +16312,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16349,7 +16349,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -16421,7 +16421,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -16462,7 +16462,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16505,7 +16505,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16544,7 +16544,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16583,7 +16583,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16622,7 +16622,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -16693,7 +16693,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16733,7 +16733,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16773,7 +16773,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16809,7 +16809,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16849,7 +16849,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -16887,7 +16887,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -16927,7 +16927,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -16968,7 +16968,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17006,7 +17006,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17043,7 +17043,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17083,7 +17083,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -17156,7 +17156,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17195,7 +17195,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17232,7 +17232,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17269,7 +17269,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17305,7 +17305,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -17343,7 +17343,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/S1inetzz/RIVE",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17380,7 +17380,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17423,7 +17423,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -17465,7 +17465,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17501,7 +17501,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17539,7 +17539,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17577,7 +17577,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17618,7 +17618,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17689,7 +17689,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17726,7 +17726,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -17835,7 +17835,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -17875,7 +17875,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17917,7 +17917,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery",
         "arXiv"
@@ -17955,7 +17955,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -17994,7 +17994,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -18037,7 +18037,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -18075,7 +18075,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -18113,7 +18113,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -18153,7 +18153,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -18195,7 +18195,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -18229,7 +18229,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -18259,7 +18259,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -18395,7 +18395,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -18468,7 +18468,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "https://github.com/Ioana-Simion/3DPoV",
       "added_at": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "arXiv"
       ]
@@ -76784,7 +76784,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-13",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -88194,7 +88194,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-12",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -101903,7 +101903,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-09",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -102324,7 +102324,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-12-09",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -202921,7 +202921,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-11-15",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -219943,7 +219943,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-11-08",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
@@ -232074,7 +232074,7 @@
       "real_robot": "Not established; verify full text.",
       "code_url": "",
       "added_at": "2026-11-07",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "sources_seen": [
         "OpenAlex discovery"
       ]
